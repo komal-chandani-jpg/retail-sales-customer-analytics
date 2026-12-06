@@ -1,0 +1,10 @@
+## Cleaning Log
+
+| Step | Issue Found             | Action Taken                                | Result                              |
+| ---- | ----------------------- | ------------------------------------------- | ----------------------------------- |
+| 1    | Duplicate rows          | Removed duplicate rows                      | 250 duplicate rows removed          |
+| 2    | Missing discount values | Identified missing values in `discount_pct` | 500 missing values identified       |
+| 3    | Blank city values       | Checked missing values in `city`            | Missing city values identified      |
+| 4    | Date validation         | Checked minimum and maximum order dates     | Date range: 2023–2025               |
+| 5    | Final data check        | Validated cleaned dataset                   | 79,750 rows after duplicate removal |
+| 6    | Feature creation        | Created `gross_sales` and `net_sales`       | New analysis columns created        |
