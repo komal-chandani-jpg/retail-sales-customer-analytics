@@ -162,15 +162,11 @@ The analysis can help management monitor sales performance, understand customer 
 
 ## Dashboard Preview
 
-### 1. Executive Overview
-![Executive Overview](executive-overview.png)
+![Executive Overview](Executive%20Overview.png)
 
-### 2. Products & Categories
-![Products & Categories](products-and-categories.png)
+![Products & Categories](Products%20%26%20Categories.png)
 
-### 3. Regions & Channels
-![Regions & Channels](regions-and-channels.png)
+![Regions & Channels](Regions%20%26%20Channels.png)
 
-### 4. Customers & Returns Analysis
-![Customers & Returns Analysis](customers-and-returns-analysis.png)
+![Customers & Returns Analysis](Customers%20%26%20Returns%20Analysis.png)
 
